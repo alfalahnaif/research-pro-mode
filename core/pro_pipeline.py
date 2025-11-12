@@ -21,7 +21,7 @@ def dedup_sources(sources: List[Dict]) -> List[Dict]:
 def extract_facts(snippet: str) -> List[str]:
     # naive split by sentences; keep informative spans
     parts = re.split(r'(?<=[.!?])\s+', snippet or "")
-    return [p.strip() for p in parts if 40 <= len(p) <= 220][:6]
+    return [p.strip() for p in parts if 20 <= len(p) <= 220][:6]
 
 def pro_answer(query: str, tav_key: str = "", temperature: float = 0.3) -> Dict:
     subqueries = plan_subqueries(query)
