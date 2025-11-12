@@ -1,0 +1,8 @@
+
+services:
+  app:
+    build: .
+    ports:
+      - "80:8501"
+    environment:
+      - TAVILY_API_KEY=${TAVILY_API_KEY}
